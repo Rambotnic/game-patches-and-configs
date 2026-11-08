@@ -1,26 +1,49 @@
-# Alice: Madness Returns
-**Patches**
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/19680/a9dc16a5a8293cea1c1d934bdbc08721708b1399.jpg" alt="Alice: Madness Returns Icon" height="30" valign="middle" />
+    Alice: Madness Returns
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [MadnessPatch](https://github.com/Wemino/MadnessPatch)
 
----
+</details>
 
-# Assetto Corsa
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/57300/2c08de657a8b273eeb55bb5bf674605ca023e381.jpg" alt="Amnesia: The Dark Descent Icon" height="30" valign="middle" />
+    Amnesia: The Dark Descent
+</h1>
+
+<details>
+<summary><b>Mods</b></summary>
+
+- [Sclerosis](https://createam.itch.io/sclerosis-an-amnesia-vr-remake)
+
+</details>
+
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/244210/c35922c480816b55f18b2843c6d838ccbc8ff825.jpg" alt="Assetto Corsa Icon" height="30" valign="middle" />
+    Assetto Corsa
+</h1>
+
 <details>
 <summary><b>Apps</b></summary>
 
 - [Content Manager](https://acstuff.club/app/)
 - [Custom Shaders Patch](https://acstuff.club/patch/)
+- [Crew Chief](https://thecrewchief.org/)
+- [SimHub](https://www.simhubdash.com/)
 - [CMRT Essential HUD](https://www.overtake.gg/downloads/cmrt-essential-hud.69475/)
 - [HUD Evolution](https://www.overtake.gg/downloads/hud-evolution-ac-evo-custom-huds.74595/)
-- [iRacing Delta Bar HUD](https://www.overtake.gg/downloads/iracingdeltabarhud.69246/)
 - [AC Sectors](https://www.overtake.gg/downloads/ac-sectors.74051/)
-- [Damage Displayer](https://www.overtake.gg/downloads/damage-displayer-by-syriker.52073/)
 - [iClicker](https://www.overtake.gg/downloads/iclicker-audible-indicator-clicks-and-more.52664/)
-- [SimHub](https://www.simhubdash.com/)
-- [Crew Chief](https://thecrewchief.org/)
 - [Extended Controls](https://www.overtake.gg/downloads/extended-controls.67824/)
 - [Comfy Map](https://www.overtake.gg/downloads/comfy-map.52623/)
-- [LUT Generator & Wheel Check](https://www.overtake.gg/downloads/lut-generator-for-ac.9740/)
 - [FFB Anti-Clip](https://www.overtake.gg/downloads/ffb-anti-clip.65648/)
 - [RARE (Rules and Race Enhancements)](https://www.overtake.gg/downloads/rare-rules-and-race-enhancements.52534/)
 
@@ -36,19 +59,20 @@
 - [Formula RSS 2013 V8](https://racesimstudio.sellfy.store/p/formula-rss-2013/)
 - [Formula RSS 3 2026 V6](https://store.racesimstudio.com/p/formula-rss-3-2026-v6/)
 - [Formula RSS 4 2024](https://store.racesimstudio.com/p/rss-4-2024/)
+- [Formula 1990 Pack](https://store.racesimstudio.com/p/f-90-pack/)
+- [Formula Hybrid Alpine 2025](https://store.racesimstudio.com/p/fha25/)
 - [RSS GT Legends Championship Pack](https://store.racesimstudio.com/p/gt-pack/)
 - [RSS GT-M Championship - Phase 1](https://store.racesimstudio.com/p/rss-gt-m/)
 - [RSS GT-M Championship - Phase 2](https://store.racesimstudio.com/p/gt-m-championship-phase-2/)
+- [RSS GT-M Championship - Phase 3](https://store.racesimstudio.com/p/gt-m-championship-phase-3/)
 - [RSS Protech P91 Hybrid Evo](https://store.racesimstudio.com/p/p91-evo/)
 - [RSS MP-H Pack 1](https://store.racesimstudio.com/p/mph-phase-1-pack/)
-- [Aston Martin DB11](https://assettocorsamods.io/cars/street/aston_martin_db111/)
-- [URD Bayro 4 GT3](https://shop.unitedracingdesign.com/p/ac-bayro-4-gt3/)
 - [VRC Prototype H Pack One](https://www.virtual-racing-cars.com/p/ac-vrc-prototype-h-pack-one/)
 - [VRC Prototype H Pack Two](https://www.virtual-racing-cars.com/p/ac-vrc-prototype-h-pack-two/)
-- [VRC Ultimate Formula 2024](https://www.virtual-racing-cars.com/p/ac-vrc-ultimate-formula-2024/)
 - [VRC Formula Lithium 2023](https://www.virtual-racing-cars.com/p/ac-formula-lithium-2023/)
 - [VRC Formula Alpha 2007 Ferrenzo F07](https://www.virtual-racing-cars.com/p/formula-alpha-2007-ferrenzo-f07/)
 - [VRC Formula Alpha 2007 McLenna MC22](https://www.virtual-racing-cars.com/p/formula-alpha-2007-mclenna-mc22/)
+- [VRC Formula Alpha 2025](https://www.virtual-racing-cars.com/p/ac-formula-alpha-2025/)
 - [VRC Formula Beta 2008](https://www.virtual-racing-cars.com/p/ac-formula-beta-2008/)
 - [VRC Formula Beta 2024](https://www.virtual-racing-cars.com/p/ac-formula-beta-2024/)
 
@@ -91,26 +115,38 @@
 - [C13 AEGIS PP Filter](https://www.overtake.gg/downloads/c13-aegis-post-processing-filter.59979/)
 - [Natural Mod PP Filter](https://www.overtake.gg/downloads/natural-mod-pp-filter.4551/)
 - [Pure](https://www.patreon.com/peterboese)
-- [New AI + Track Fixing mega pack](https://www.overtake.gg/downloads/new-ai-fixing-mega-pack-vol-1.62150/updates#resource-update-110879)
 - [Fonsecker Sound Pack Part 1](https://www.overtake.gg/downloads/fonsecker-sound-pack-part-1.7226/)
 - [Fonsecker Sound Pack Part 2](https://www.overtake.gg/downloads/fonsecker-sound-pack-part-2.10230/)
 - [Fonsecker Sound Pack Part 3](https://www.overtake.gg/downloads/fonsecker-sound-pack-part-3.12240/)
 - [Fonsecker Sound Pack Part 4 (Porsche Pack)](https://www.overtake.gg/downloads/fonsecker-sound-pack-part-4-porsche-pack.13468/)
 - [ACC Curbs and Surface sounds for AC](https://www.overtake.gg/downloads/acc-curbs-and-surface-sounds-for-ac.61378/)
+- [ACC Style Pit Indicator](https://www.overtake.gg/downloads/acc-style-pit-indicator-for-assetto-corsa.76787/)
 - [Formula RSS 2013 V8 Community Skin Pack](https://www.overtake.gg/downloads/formula-rss-2013-v8-f1-2013-community-skinpack.48911/)
 - [Nyanborghini Purracan Skin](https://www.overtake.gg/downloads/nyanborghini-purracan.28258/)
 - [shadow118's F1 Liveries and Resources](https://www.overtake.gg/members/shadow118.231192/#resources)
+- [RasmusP's LUTs for G27/29 and DFGT](https://www.overtake.gg/downloads/rasmusps-luts-for-g27-29-and-dfgt.16799/)
 
 </details>
 
----
 
-# Automobilista 2
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/1066890/c3099dee505501dc6ca8800ff9042495729d2903.jpg" alt="Automobilista 2 Icon" height="30" valign="middle" />
+    Automobilista 2
+</h1>
+
+<details>
+<summary><b>Apps</b></summary>
+
+- [Zero to Apex](https://www.overtake.gg/downloads/career-mode-fully-automated-no-race-setup-needed-zero-to-apex.85567/)
+
+</details>
+
 <details>
 <summary><b>Skins</b></summary>
 
 - [F1 1997 Skinpack for Formula V10 Gen 1](https://www.overtake.gg/downloads/f1-1997-skinpack-for-formula-v10-gen-1.80687/)
-- [F1 2002 Skinpack for Formula V10 Gen 2](https://www.overtake.gg/downloads/f1-2002-skinpack-for-formula-v10-gen-2.82280/)
+- [F1 2001 Skinpack for Formula V10 Gen 2](https://www.overtake.gg/downloads/f1-2001-skinpack-for-formula-v10-gen-2.77665/)
 - [F1 2005 Skinpack for Formula V10 Gen 3](https://www.overtake.gg/downloads/f1-2005-skinpack-for-formula-v10-gen-3.85455/)
 - [F1 2006 Skinpack for Formula V8 Gen 1](https://www.overtake.gg/downloads/f1-2006-skinpack.84740/)
 - [F1 2010 Skinpack for Formula V8 Gen 3](https://www.overtake.gg/downloads/f1-2010-skinpack-for-formula-v8-gen-3.81401/)
@@ -127,33 +163,69 @@
 
 </details>
 
----
 
-# Blood: Fresh Supply
-**Source Port**
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/1010750/0bef18eecebed30f5adf1a40adb5465de2703990.jpg" alt="Blood: Fresh Supply Icon" height="30" valign="middle" />
+    Blood: Fresh Supply
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [NotBlood](https://github.com/clipmove/NotBlood)
 
-**Mods**
+</details>
+
+<details>
+<summary><b>Mods</b></summary>
+
 - [Death Wish](https://www.moddb.com/mods/death-wish-for-blood)
 - [Voxel Pack](https://github.com/fgsfds/Blood-Voxel-Pack)
 
----
+</details>
 
-# Classic Marathon 2
-**Mods**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/2398490/912c72275672eece179f1cc663743f2e130dd2ff.jpg" alt="Classic Marathon 2 Icon" height="30" valign="middle" />
+    Classic Marathon 2
+</h1>
+
+<details>
+<summary><b>Mods</b></summary>
+
 - [Feel The Noise - Fan Soundtrack by Talashar](https://steamcommunity.com/sharedfiles/filedetails/?id=3332007811)
 
----
+</details>
 
-# Classic Marathon Infinity
-**Mods**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/2398520/d9f273aece20d40999846982f5e543ad3a6d532f.jpg" alt="Classic Marathon Infinity Icon" height="30" valign="middle" />
+    Classic Marathon Infinity
+</h1>
+
+<details>
+<summary><b>Mods</b></summary>
+
 - [Strange Aeons - Fan Soundtrack by Talashar](https://steamcommunity.com/sharedfiles/filedetails/?id=3310109344)
 
----
+</details>
 
-# Counter-Strike
-**Bots**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/10/6b0312cda02f5f777efa2f3318c307ff9acafbb5.jpg" alt="Counter-Strike Icon" height="30" valign="middle" />
+    Counter-Strike
+</h1>
+
+<details>
+<summary><b>Bots</b></summary>
+
 - [YaPB - Yet another PODBot](https://github.com/yapb/yapb/)
+
+</details>
 
 <details>
 <summary><b>Mods</b></summary>
@@ -164,52 +236,112 @@
 
 </details>
 
----
 
-# Daikatana
-**Patches**
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/242980/a4e97d9e05bfe1ad161aeda934695a3cb313b9e4.jpg" alt="Daikatana Icon" height="30" valign="middle" />
+    Daikatana
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [Unofficial 1.3 Patch](https://github.com/maraakate/daikatana/)
 
----
+</details>
 
-# Day of Defeat
-**Bots**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/30/aadc0ce51ff6ba2042d633f8ec033b0de62091d0.jpg" alt="Day of Defeat Icon" height="30" valign="middle" />
+    Day of Defeat
+</h1>
+
+<details>
+<summary><b>Bots</b></summary>
+
 - [Sturmbot](https://sturmbot.org/)
 
----
+</details>
 
-# Deathmatch Classic
-**Bots**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/40/c525f76c8bc7353db4fd74b128c4ae2028426c2a.jpg" alt="Deathmatch Classic Icon" height="30" valign="middle" />
+    Deathmatch Classic
+</h1>
+
+<details>
+<summary><b>Bots</b></summary>
+
 - [Parabot](https://github.com/nekonomicon/Parabot/)
 
----
+</details>
 
-# DOOM and DOOM II
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/2280/3e5e70b1e0c4869dc3276b10b830f6ce9d341cf9.jpg" alt="DOOM + DOOM II Icon" height="30" valign="middle" />
+    DOOM + DOOM II
+</h1>
+
 I have a separate repository just for this: [doomlauncher-mod-pack](https://github.com/TheRambotnic/doomlauncher-mod-pack)
 
----
 
-# DOOM 3
-**Source Port**
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/208200/00b2e4a81c7305be9203e17010d3a5ab51f53737.jpg" alt="DOOM 3 Icon" height="30" valign="middle" />
+    DOOM 3
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [dhewm 3](https://github.com/dhewm/dhewm3)
 
----
+</details>
 
-# Duke Nukem 3D
-**Source Port**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/359850/6e9cb4179b64a39e440694c3e3add0280c5d076c.jpg" alt="Duke Nukem 3D Icon" height="30" valign="middle" />
+    Duke Nukem 3D
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [EDuke32](https://www.eduke32.com/)
 
----
+</details>
 
-# F.E.A.R. (incl. Extraction Point and Perseus Mandate)
-**Patches**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/21090/71f118282be5aaa34eb82506593130ecfcc6a90b.jpg" alt="F.E.A.R. Icon" height="30" valign="middle" />
+    F.E.A.R.
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [EchoPatch](https://github.com/Wemino/EchoPatch)
 
----
+</details>
 
-# Half-Life
-**Source Port**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/70/95be6d131fc61f145797317ca437c9765f24b41c.jpg" alt="Half-Life Icon" height="30" valign="middle" />
+    Half-Life
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [Xash 3D FWGS](https://github.com/FWGS/xash3d-fwgs)
+
+</details>
 
 <details>
 <summary><b>Mods</b></summary>
@@ -233,17 +365,29 @@ I have a separate repository just for this: [doomlauncher-mod-pack](https://gith
 
 </details>
 
-**Bots**
+<details>
+<summary><b>Bots</b></summary>
+
 - [Parabot](https://github.com/nekonomicon/Parabot/)
+
+</details>
 
 > [!NOTE]
 > When using Parabot, the scripted sequences in singleplayer will break. Before installing it, make sure to do a backup of your `liblist.gam` file inside of `<Your Steam Directory/steamapps/common/Half-Life/valve`. To uninstall Parabot, simply replace the `liblist.gam` file with the one you just backed up.
 
----
 
-# Half-Life 2
-**Patches**
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/220/fcfb366051782b8ebf2aa297f3b746395858cb62.jpg" alt="Half-Life 2 Icon" height="30" valign="middle" />
+    Half-Life 2
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [QoL Improvements](https://drive.google.com/drive/u/0/folders/1QIhGnVIUntIBv5rkHvFDgDTcuYnwyowK)
+
+</details>
 
 <details>
 <summary><b>Mods</b></summary>
@@ -259,19 +403,35 @@ I have a separate repository just for this: [doomlauncher-mod-pack](https://gith
 
 </details>
 
----
 
-# Painkiller: Black Edition
-**Patches**
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/39530/3e8830b9553bc7b12fb3762eec097b44551988b2.jpg" alt="Painkiller: Black Edition Icon" height="30" valign="middle" />
+    Painkiller: Black Edition
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [Ultimate Community Patch RC3](https://steamcommunity.com/sharedfiles/filedetails/?id=1789104850)
 
 In case the above link doesn't work, try [this one](https://drive.google.com/drive/u/0/folders/1cGoS4fiQLHw3v-EVVFcIoEDOb27SQgu6)
 
----
+</details>
 
-# Quake
-**Source Port**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/2310/e5bdf8dc7759c573fe525d45b69011f6a173a984.jpg" alt="Quake Icon" height="30" valign="middle" />
+    Quake
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [Ironwail](https://github.com/andrei-drexler/ironwail)
+
+</details>
 
 <details>
 <summary><b>Mods</b></summary>
@@ -287,31 +447,52 @@ In case the above link doesn't work, try [this one](https://drive.google.com/dri
 
 </details>
 
-**Bots**
+<details>
+<summary><b>Bots</b></summary>
+
 - [Rogue Bot](https://github.com/Jason2Brownlee/QuakeBotArchive/blob/main/bin/rbot.zip) <span style="color: red;">*</span>
 
 <span style="color: red;">*</span> Quake Bot Archive: https://github.com/Jason2Brownlee/QuakeBotArchive
 
+</details>
+
 > [!NOTE]
 > To make music work with Ironwail, simply go into the game's/mod's folder and create a new folder named "music". Place all .ogg files inside.
 
----
 
-# Quake 2
-**Source Port**
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/2320/f4f8eda991901eae74562c30ba6e68715e3d6dcf.jpg" alt="Quake II Icon" height="30" valign="middle" />
+    Quake II
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [Yamagi Quake II](https://www.yamagi.org/quake2/)
 
-**Mods**
+</details>
+
+<details>
+<summary><b>Mods</b></summary>
+
 - [AQtion](https://store.steampowered.com/app/1978800/AQtion/)
 
-**Bots**
-- [Gladiator Bot](https://mrelusive.com/oldprojects/gladiator/download.shtml.htm)
+</details>
 
----
 
-# Quake 3 Arena
-**Source Port**
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/2200/bf6cde8c939be8c50d1efcabf4cdd9b44c5c11c7.jpg" alt="Quake III Arena Icon" height="30" valign="middle" />
+    Quake III Arena
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [Quake3e](https://github.com/ec-/Quake3e)
+
+</details>
 
 <details>
 <summary><b>Mods</b></summary>
@@ -327,56 +508,130 @@ In case the above link doesn't work, try [this one](https://drive.google.com/dri
 
 </details>
 
-# Quake 4
-**Patches**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/2210/ecbd9d78b949ba6875c4adfc77ca4aab343ec858.jpg" alt="Quake 4 Icon" height="30" valign="middle" />
+    Quake 4
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [Quake 4 Tweaker](https://community.pcgamingwiki.com/files/file/1009-quake-4-tweaker/)
 
----
+</details>
 
-# Return to Castle Wolfenstein
-**Source Port**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/9010/5a588b9863f6e2a8e6dfb8a9c5217e7e90b5406d.jpg" alt="Return to Castle Wolfenstein Icon" height="30" valign="middle" />
+    Return to Castle Wolfenstein
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [iortcw](https://github.com/iortcw/iortcw)
 
-**Mods**
+</details>
+
+<details>
+<summary><b>Mods</b></summary>
+
 - [RealRTCW](https://store.steampowered.com/app/1379630/RealRTCW/)
 
----
+</details>
 
-# Shadow Warrior Classic
-**Source Port**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/225160/782389ab2535d0bf97f1b00ae772640a9ae09b00.jpg" alt="Shadow Warrior Classic Redux Icon" height="30" valign="middle" />
+    Shadow Warrior Classic Redux
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [Raze](https://raze.zdoom.org/about)
 
----
+</details>
 
-# SiN Gold
-**Source Port**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/1313/d046d5d3609d451a8d788790c55790dc5977516b.jpg" alt="SiN Gold Icon" height="30" valign="middle" />
+    SiN Gold
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
 - [Dominatrix](https://github.com/rohit-n/dominatrix)
 
----
+</details>
 
-# Team Fortress Classic
-**Bots**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/20/38ea7ebe3c1abbbbf4eabdbef174c41a972102b9.jpg" alt="Team Fortress Classic Icon" height="30" valign="middle" />
+    Team Fortress Classic
+</h1>
+
+<details>
+<summary><b>Bots</b></summary>
+
 - [FoxBot](https://github.com/APGRoboCop/foxbot)
 
----
+</details>
 
-# Unreal Gold
-**Patches**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/13250/ea4f234ffce6f7c645ccad169c1b6250f3c9cc6c.jpg" alt="Unreal Gold Icon" height="30" valign="middle" />
+    Unreal Gold
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [OldUnreal 227 patch](https://www.oldunreal.com/downloads/unreal/)
 
-**Mods**
+</details>
+
+<details>
+<summary><b>Mods</b></summary>
+
 - [The One](https://www.oldunreal.com/phpBB3/viewtopic.php?p=101445#p101445)
 
----
+</details>
 
-# Unreal Tournament
-**Patches**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/13240/a0e90c4ba9ba0128619d88e799108d5c2d5f0320.jpg" alt="Unreal Tournament Icon" height="30" valign="middle" />
+    Unreal Tournament
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [OldUnreal Patch](https://github.com/OldUnreal/UnrealTournamentPatches)
 - [Widescreen support](https://github.com/alexstrout/foxWSFix-UT99)
 - [Direct3D 10 renderer](http://kentie.net/article/d3d10drv/)
 
----
+</details>
 
-# Unreal Tournament 2004
-**Patches**
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/13230/db3782214c4285c254f632b0e803ed341c250c9d.jpg" alt="Unreal Tournament 2004 Icon" height="30" valign="middle" />
+    Unreal Tournament 2004
+</h1>
+
+<details>
+<summary><b>Patches</b></summary>
+
 - [OldUnreal Patch](https://github.com/OldUnreal/UT2004Patches)
+
+</details>
