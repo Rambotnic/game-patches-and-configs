@@ -546,6 +546,20 @@ In case the above link doesn't work, try [this one](https://drive.google.com/dri
 
 
 <h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/41050/4956a734f31c6eb60a2ec090c29830467e069333.jpg" alt="Serious Sam Classic Icon" height="30" valign="middle" />
+    Serious Sam Classic: The First Encounter + The Second Encounter
+</h1>
+
+<details>
+<summary><b>Source Port</b></summary>
+
+- [SuperProject](https://github.com/SamClassicPatch/SuperProject)
+
+</details>
+
+
+
+<h1>
     <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/225160/782389ab2535d0bf97f1b00ae772640a9ae09b00.jpg" alt="Shadow Warrior Classic Redux Icon" height="30" valign="middle" />
     Shadow Warrior Classic Redux
 </h1>
