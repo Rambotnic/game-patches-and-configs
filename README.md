@@ -74,3 +74,13 @@ If playing Opposing Force, make sure `fps_max` is equal or lower than 120. Anyth
 Replace `[MONITOR WIDTH]` and `[MONITOR HEIGHT]` with your monitor's resolution, and `[MONITOR REFRESH RATE]` with your monitor's native refresh rate.
 
 </details>
+
+<details>
+<summary><h3>Le Mans Ultimate</h3></summary>
+
+**Compatibility Tool:** Proton-CachyOS-LMU-1.4.3-v3
+```
+__VK_LAYER_NV_optimus=NVIDIA_only __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia PROTON_NO_WM_DECORATION=1 PROTON_ENABLE_WAYLAND=1 PROTON_USE_NTSYNC=1 gamemoderun %command%
+```
+
+</details>
