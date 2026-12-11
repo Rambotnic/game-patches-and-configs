@@ -285,7 +285,84 @@
     DOOM + DOOM II
 </h1>
 
-I have a separate repository just for this: [doomlauncher-mod-pack](https://github.com/TheRambotnic/doomlauncher-mod-pack)
+I have a separate repository just for this: [doomlauncher-mod-pack](https://github.com/TheRambotnic/doomlauncher-mod-pack). But I'll link everything here as well.
+
+<details>
+<summary><b>Source Port</b></summary>
+
+- [DSDA-Doom](https://github.com/dsda-org/dsda-doom/)
+- [UZDoom](https://github.com/UZDoom/UZDoom/)
+
+</details>
+
+<details>
+<summary><b>Launcher</b></summary>
+
+- [Doom Runner](https://github.com/Youda008/DoomRunner/)
+
+</details>
+
+<details>
+<summary><b>Megawads/Map Packs</b></summary>
+
+- [Ancient Aliens](https://www.doomworld.com/vb/thread/87784)
+- [AUGER;ZENITH](https://www.doomworld.com/vb/thread/123042)
+- [Back to Saturn X Episode 1: Get Out Of My Stations](https://www.doomworld.com/vb/thread/62529)
+- [Back to Saturn X Episode 2: Tower In The Fountain Of Sparks](https://www.doomworld.com/vb/thread/69960)
+- [Eviternity](https://www.doomworld.com/vb/thread/103425)
+- [Eviternity II](https://www.doomworld.com/vb/thread/142015)
+- [SCYTHE](https://www.doomworld.com/idgames/levels/doom2/megawads/scythe)
+- [Stardate 20X6](https://www.doomworld.com/vb/thread/64351)
+- [Stardate 20X7](https://www.doomworld.com/vb/thread/85502)
+- [Sunlust](https://www.doomworld.com/vb/thread/68089)
+- [Valiant](https://www.doomworld.com/vb/thread/71704)
+- [SIGIL + SIGIL II](https://romero.com/sigil)
+
+</details>
+
+<details>
+<summary><b>Mods</b></summary>
+
+- [Ashes 2063](https://www.moddb.com/mods/ashes-2063)
+- [Brutal Doom](https://www.moddb.com/mods/brutal-doom)
+    - [Brutal Doom Platinum](https://github.com/EmeraldCoasttt/BrutalDoomPlatinum)
+	- [Extermination Day](https://www.moddb.com/mods/brutal-doom/forum/thread/extermination-day-beta-001-download)
+- [Brutal Doom 64](https://www.moddb.com/mods/brutal-doom-64)
+	- [v2.5 Patch](https://www.moddb.com/mods/brutal-doom-64/addons/brutal-doom-64-v2-patched)
+	- [DOOM 64 ULTIMATE MUSIC PACK](https://www.moddb.com/mods/brutal-doom-64/addons/the-doom-64-ultimate-music-pack)
+- [Brutal Heretic RPG](https://nzdoom.net/showthread.php?tid=3)
+- [Brutal Hexen RPG](https://nzdoom.net/showthread.php?tid=2)
+- [Brutal Wolfenstein](https://www.moddb.com/mods/brutal-wolfenstein-3d)
+- [Embers of Armageddon](https://www.moddb.com/mods/embers-of-armageddon)
+- [Lambda](https://www.moddb.com/mods/lambda-for-doom-and-d00m-2)
+- [Live Through Doom](https://discord.gg/sAE7jDT)
+- [Project Brutality](https://github.com/pa1nki113r/Project_Brutality)
+- [Siren](https://www.moddb.com/mods/siren-doom-tc)
+
+</details>
+
+<details>
+<summary><b>Misc</b></summary>
+
+- [Brutal Doom v21 Monsters Only](https://www.moddb.com/mods/brutal-doom/downloads/bdv21-monsters-only-version)
+- [Brutal Doom 64 Monsters Only](https://www.moddb.com/mods/brutal-doom-64/addons/brutal-doom-64-monsters-gzdoom-only)
+- [Doom 2 & Heretic Minor Sprite Fixing Projects](https://forum.zdoom.org/viewtopic.php?t=36713)
+- [GZSprFix 2.0 (Revenant100's sprite fixes repacked for GZDoom)](https://forum.zdoom.org/viewtopic.php?t=74649)
+- [IDKFA Soundtrack](https://www.moddb.com/mods/brutal-doom/addons/idkfa-doom-soundtrack)
+- [Hitmarkers](https://www.wad-archive.com/wad/782cb71865e196ea2e4c99b27eb7ce292d42f6b4)
+- [ZMovement 3.2.1](https://forum.zdoom.org/viewtopic.php?t=65095)
+- [Smooth Doom](https://www.doomworld.com/vb/thread/69451)
+- [Alternate Dark Ambient Music Pack](https://www.moddb.com/mods/brutal-doom/addons/alternate-dark-ambient-music-pack)
+- [DoomGals Companion Mod](https://s20-tbl.itch.io/doomgals)
+- [Plutonia MIDI Pack](https://www.doomworld.com/vb/thread/63561)
+- [Plutonia MIDI Pack Metal Cover](https://mega.nz/#!rt9lWQ5S!KigeOsjGNqQntAc60HKLV95MloqhBIMjRUz0R2nDiNI)
+- [Tilt++](https://forum.zdoom.org/viewtopic.php?t=55413)
+- [HXRTC HUD Platinum](https://github.com/FelesNoctis/HXRTCHUD_Platinum)
+- [Damage Indicator](https://www.moddb.com/mods/qol-power-trip/addons/damage-indicator1)
+- [Bolognese Gore Mod](https://www.moddb.com/mods/brutal-doom/downloads/bolognese-gore-mod-v20)
+- [Target Spy](https://github.com/mmaulwurff/target-spy)
+
+</details>
 
 
 
