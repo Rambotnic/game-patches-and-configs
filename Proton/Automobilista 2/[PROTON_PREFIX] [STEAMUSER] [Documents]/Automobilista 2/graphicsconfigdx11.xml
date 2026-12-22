@@ -36,9 +36,9 @@
         <prop name="SharpeningClamp" type="Fct" />
         <prop name="OffsetBias" type="Fct" />
     </class>
-    <data class="GraphicConfigData" id="0x426C8D40">
+    <data class="GraphicConfigData" id="0x426DA380">
         <prop name="Name" data="" />
-        <prop name="Build" data="3436" />
+        <prop name="Build" data="3541" />
         <prop name="Version" version="2" />
         <prop name="Mode" adapter="0" width="1920" height="1080" refresh_num="144000" refresh_dem="1000" />
         <prop name="Vsync" vsync="0" />

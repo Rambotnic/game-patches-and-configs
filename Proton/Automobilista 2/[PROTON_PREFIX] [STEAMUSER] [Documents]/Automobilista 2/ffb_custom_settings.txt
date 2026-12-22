@@ -4,7 +4,7 @@
 
  
 # Daniels "Topspeed all-ine" Custom File for all Bases 1-32Nm
-# Version 1.71 (Hotfix) 
+# Version 1.91 (Hotfix)
 
  
 ####################################################################################################################################
@@ -128,7 +128,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -202,7 +202,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -276,7 +276,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -350,7 +350,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -424,7 +424,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -490,7 +490,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -556,7 +556,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -634,7 +634,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -711,8 +711,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 56%                  Gain: 60%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 15%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 13%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -738,8 +738,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 180%
+# Natural Friction: 14%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -783,8 +783,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 56%                  Gain: 60%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 15%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 13%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -810,8 +810,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 180%
+# Natural Friction: 14%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -855,8 +855,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 56%                  Gain: 60%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 15%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 12%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%             Damping: 10%                    Damping: 10%
 
 
 
@@ -882,8 +882,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 190%
+# Natural Friction: 14%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -927,8 +927,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 58%                  Gain: 62%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 16%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 13%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -954,8 +954,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 200%
+# Natural Friction: 14%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -999,8 +999,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 58%                  Gain: 62%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 16%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 14%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1026,8 +1026,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 200%
+# Natural Friction: 14%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -1071,8 +1071,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 58%                  Gain: 62%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 19%                   FX: 18%                   FX: 22%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 16%                   FX: 16%                   FX: 20%                           FX: 13%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1098,8 +1098,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 200%
+# Natural Friction: 14%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -1143,8 +1143,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 58%                  Gain: 62%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 19%                   FX: 18%                   FX: 22%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 16%                   FX: 16%                   FX: 20%                           FX: 13%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1170,8 +1170,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 200%
+# Natural Friction: 15%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -1215,8 +1215,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 62%                  Gain: 62%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 20%                   FX: 20%                   FX: 23%                           FX: 16%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 19%                   FX: 19%                   FX: 21%                           FX: 15%
+# Damping: 5%               Damping: 5%               Damping: 5%                       Damping: 5%
 
 
 
@@ -1287,8 +1287,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 56%                  Gain: 60%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 15%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 13%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1314,8 +1314,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 180%
+# Natural Friction: 15%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -1359,8 +1359,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 56%                  Gain: 60%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 15%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 13%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1386,8 +1386,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 180%
+# Natural Friction: 15%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -1430,8 +1430,8 @@
 # (GT3/GT4/GT1/LMDh etc..)  (incl. Superkart)         (Formula Dirt/Kart Cross/RX)      (Super Cars/Hyper Cars/ TS Cup Cars)     
 # Gain 56%                  Gain: 60%                 Gain: 50%                         Gain: 50%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
-# FX: 18%                   FX: 15%                   FX: 21%                           FX: 14%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# FX: 15%                   FX: 12%                   FX: 18%                           FX: 12%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1457,8 +1457,8 @@
 
 # Base Force Effects:
 # Natural Damping: 0%
-# Natural Friction: 8%
-# Natural Inertia: 180%
+# Natural Friction: 15%
+# Natural Inertia: 300%
 # Wheel Spring Strength: 0%
 # Speed-dependent Damping: 0% 
 # Start Point of Speed-dependent Damping: 0 km/h
@@ -1503,7 +1503,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1547,7 +1547,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1591,7 +1591,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1635,7 +1635,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1679,7 +1679,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1839,7 +1839,7 @@
 # Gain 62%                  Gain: 65%                 Gain: 54%                         Gain: 54%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 21%                   FX: 18%                   FX: 24%                           FX: 16%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 10%              Damping: 10%              Damping: 10%                      Damping: 10%
 
 
 
@@ -1883,7 +1883,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -1933,7 +1933,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -1989,7 +1989,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -2045,7 +2045,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -2101,7 +2101,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -2157,7 +2157,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -2213,7 +2213,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -2270,7 +2270,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -2327,7 +2327,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2370,7 +2370,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2413,7 +2413,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2456,7 +2456,7 @@
 # Gain 62%                  Gain: 67%                 Gain: 55%                         Gain: 55%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 22%                   FX: 19%                   FX: 25%                           FX: 19%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 # Steering range: 900
@@ -2498,7 +2498,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2541,7 +2541,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2592,7 +2592,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2643,7 +2643,7 @@
 # Gain 62%                  Gain: 65%                 Gain: 54%                         Gain: 54%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 21%                   FX: 18%                   FX: 24%                           FX: 16%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2694,7 +2694,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2745,7 +2745,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2796,7 +2796,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2847,7 +2847,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2898,7 +2898,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2952,7 +2952,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -2997,7 +2997,6 @@
 
 ######################################################################################
 
-
 # For Cammus C5 (5Nm)
 
 
@@ -3006,7 +3005,7 @@
 # Gain 62%                  Gain: 65%                 Gain: 54%                         Gain: 54%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 21%                   FX: 18%                   FX: 24%                           FX: 16%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3060,7 +3059,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 55%                         Gain: 55%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 28%                   FX: 27%                   FX: 30%                           FX: 27%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3103,7 +3102,7 @@
 # Gain 62%                  Gain: 67%                 Gain: 56%                         Gain: 56%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 32%                   FX: 27%                   FX: 34%                           FX: 27%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3146,7 +3145,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 54%                         Gain: 54%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 32%                   FX: 27%                   FX: 34%                           FX: 27%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3189,7 +3188,7 @@
 # Gain: 80%                 Gain: 90%                 Gain: 80%                         Gain: 80%   
 # LFB: 5%                   LFB: 5%                   LFB: 5%                           LFB: 5%
 # FX:  32%                  FX: 30%                   FX: 35%                           FX: 30%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3232,7 +3231,7 @@
 # Gain: 70%                 Gain: 75%                 Gain: 64%                         Gain: 64%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX:  32%                  FX: 30%                   FX: 35%                           FX: 30%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3277,7 +3276,7 @@
 # Gain: 90%                 Gain: 90%                 Gain: 90%                         Gain: 90%   
 # LFB: 5%                   LFB: 5%                   LFB: 5%                           LFB: 5%
 # FX:  34%                  FX: 32%                   FX: 36%                           FX: 32%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3320,7 +3319,7 @@
 # Gain 62%                  Gain: 65%                 Gain: 54%                         Gain: 54%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 21%                   FX: 18%                   FX: 24%                           FX: 16%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
 
 
 
@@ -3365,7 +3364,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 28%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
  
 
 
@@ -3410,7 +3409,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3465,7 +3464,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3521,7 +3520,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3577,7 +3576,7 @@
 # Gain 64%                  Gain: 70%                 Gain: 55%                         Gain: 55%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 22%                   FX: 19%                   FX: 24%                           FX: 17%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3629,7 +3628,7 @@
 # Gain 62%                  Gain: 66%                 Gain: 53%                         Gain: 53%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3681,7 +3680,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3733,7 +3732,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3770,7 +3769,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3807,7 +3806,7 @@
 # Gain: 100%                Gain: 100%                Gain: 90%                         Gain: 92%   
 # LFB: 5%                   LFB: 5%                   LFB: 5%                           LFB: 5%
 # FX:  29%                  FX: 31%                   FX: 32%                           FX: 27%
-# Damping: 40%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 30%              Damping: 30%              Damping: 30%                      Damping: 30%
 
 
  
@@ -3845,7 +3844,7 @@
 # Gain: 100%                Gain: 100%                Gain: 90%                         Gain: 92%   
 # LFB: 5%                   LFB: 5%                   LFB: 5%                           LFB: 5%
 # FX: 29%                   FX: 31%                   FX: 32%                           FX: 27%
-# Damping: 35%              Damping: 35%              Damping: 35%                      Damping: 35%
+# Damping: 25%              Damping: 25%              Damping: 25%                      Damping: 25%
   
 
 
@@ -3882,7 +3881,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3924,7 +3923,7 @@
 # Gain 60%                  Gain: 65%                 Gain: 52%                         Gain: 52%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 20%                   FX: 17%                   FX: 23%                           FX: 15%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -3966,7 +3965,7 @@
 # Gain 65%                  Gain: 65%                 Gain: 55%                         Gain: 55%   
 # LFB: 0%                   LFB: 0%                   LFB: 0%                           LFB: 0%
 # FX: 22%                   FX: 20%                   FX: 25%                           FX: 18%
-# Damping: 35%              Damping: 40%              Damping: 40%                      Damping: 40%
+# Damping: 20%              Damping: 20%              Damping: 20%                      Damping: 20%
 
 
 
@@ -4046,7 +4045,7 @@
 # Main dials
 #
 
-(master_rack                  0.85)				
+(master_rack                  0.83)				
 (master_road                  1.30)				
 (master_effects               1.55)				
 (gain2                        (min 1 gain))
@@ -4062,36 +4061,36 @@
 #
 
 
-(tighten_range                0.028)		
+(tighten_range                0.029)		
 (tighten_falloff              0.012)						
-(power_steering_angle         0.18)             
-(tyre_initial_resist          3.9)
+(power_steering_angle         0.23)             
+(tyre_initial_resist          3.95)
 (tyre_resistance1_timing      0.000)    
 (tyre_resistance1_lo_df       1.00)	
 (tyre_resistance1_hi_df       1.00)	
 (rack_friction                (* damping 0.70))
 (lfb_slider_strength          1.00)		
 (center_full                  (blend (min 1.00 (* lfb_slider 12)) 1.0  0.0))		
-(over_steer_scale             4.20)
-(under_steer_scale            4.20)
-(exaggerate_front_load_feel   1.90)
-(exaggerate_front_load_feel_hi_df 1.90)
+(over_steer_scale             5.80)
+(under_steer_scale            5.80)
+(exaggerate_front_load_feel   1.7)
+(exaggerate_front_load_feel_hi_df 1.7)
 (limit_high_df                1.0)	        
 (velocity_res_scale           0.90)		
 (velocity_res_offset          0.54)
 (vel_rot_scale                1.00)
-(vel_rot_limit_coef           1.33)
+(vel_rot_limit_coef           1.31)
 (static_force_reduction_timing 2.00)		
 (normal_static_force_reduction 0.00)	
 (slip_crossover_line2_start_y  0.10)
 (slip_crossover_line2_end_y    1.05)
 (subtract_rot_velocity        (* damping 2))
 (accel_feel                   0.00)
-(brake_feel                   2.40)
-(front_drive_torque_feel      0.20)
+(brake_feel                   6.00)
+(front_drive_torque_feel      0.12)
 (rear_drive_torque_feel       0.0)
-(front_tyre_stretch_feel      0.42)
-(rear_tyre_stretch_feel       0.42)
+(front_tyre_stretch_feel      0.55)
+(rear_tyre_stretch_feel       0.50)
 (relax_os_line2_start_y       0.0000)	
 (relax_os_pos                 0.0012)
 (relax_os_width               0.00263)
@@ -4104,11 +4103,13 @@
 (brake_feel_follow_weight     2.40)
 (accel_feel_follow_weight     3.80)
 (brake_coef                   1.18)
-(centering                    0.49)
+(centering                    0.45)
 (on_off_throttle_feel         0.0)		
-(tear_threshold               0.25)	
+(tear_threshold               0.24)	
 (scrub_threshold              0.06)
 (road_rolling_slip_feel       1)
+(dk_wheel_time                0.65)
+(dk_wheel_light               0.50)  
 
 
 ###########################################################
@@ -4119,11 +4120,11 @@
 (texture_scale                0.5)
 (micro_bumps_scale            0.035)
 (micro_bumps_smooth           0.004)
-(kerbs_surface_scale          2.05)
-(kerbs_surface_smooth         0.002)
-(kerb_bump_scale              3.30)	
-(large_track_bump_scale       2.20)		
-(large_offroad_bump_scale     3.2)		
+(kerbs_surface_scale          2.15)
+(kerbs_surface_smooth         0.0014)
+(kerb_bump_scale              3.25)	
+(large_track_bump_scale       2.15)		
+(large_offroad_bump_scale     3.40)		
 
 
 ###########################################################
@@ -4133,11 +4134,11 @@
 
 (engine_scale_at_still        0.15)
 (engine_scale_at_speed        0.0)
-(scrub_scale                  2.40)
-(tear_scale                   0.30)
-(tear_hard                    0.35)
-(scrub_frq_scale              0.40)
-(tear_frq_scale               4.5)
+(scrub_scale                  5.00)
+(tear_scale                   0.20)
+(tear_hard                    0.25)
+(scrub_frq_scale              0.45)
+(tear_frq_scale               4.2)
 (flatspots_scale              0.00)		
 (suspension_scale             0.30)		
 (rear_bump_scale              0.30)
@@ -4194,8 +4195,8 @@
 (isKart                  (if (min 0 (- steer_ratio 5)) 1 0))
 
 
-(force_scale             (if isKart 2.1  	force_scale))
-(scrub_scale 		 (if isKart 6.0 scrub_scale ))
+(force_scale             (if isKart 1.6  	force_scale))
+(scrub_scale 		 (if isKart 7.0 scrub_scale ))
 
 ###########################################################
 #
@@ -4287,11 +4288,14 @@
 (l2 (* (if (min 0 slip_rr) -1 1) (+ slip_crossover_line2_start_y (* (abs slip_rr) (- slip_crossover_line2_end_y slip_crossover_line2_start_y)))))
 (b       (/ 1 (+ 1 (power e (* 7 (- (/ (- slip_rr p) w) 0.5))))))
 (slip_rr2 (+ (* l1 b) (* l2 (- 1 b))))
+(slip_fl2 (* dk_wheel_light (power (min 1 (/ (max 0 FL_slide) dk_wheel_time)) 2.5)))
+(slip_fr2 (* dk_wheel_light (power (min 1 (/ (max 0 FR_slide) dk_wheel_time)) 2.5)))
 
-(slip_fl2           (min 0.2 slip_fl2))
-(slip_fr2           (min 0.2 slip_fr2))
-(slip_rl2           (min 0.2 slip_rl2))
-(slip_rr2           (min 0.2 slip_rr2))
+
+(slip_fl2           (min 0.55 slip_fl2))
+(slip_fr2           (min 0.55 slip_fr2))
+(slip_rl2           (min 0.1 slip_rl2))
+(slip_rr2           (min 0.1 slip_rr2))
 
 (slip_fl2           (smooth slip_fl2 0.001))
 (slip_fr2           (smooth slip_fr2 0.001))
@@ -4300,8 +4304,8 @@
 
 (grip_fl            (- 1.015 slip_fl2))
 (grip_fr            (- 1.015 slip_fr2))
-(grip_rl            (- 1.020 slip_rl2))
-(grip_rr            (- 1.020 slip_rr2))
+(grip_rl            (- 1.015 slip_rl2))
+(grip_rr            (- 1.015 slip_rr2))
 
 
 
@@ -4433,8 +4437,8 @@
 (grip_feel_front  (min 1 (/ (+ (* grip_fl rel_weight_FL) (* grip_fr rel_weight_FR)) (max 0.0001 (+ rel_weight_FL rel_weight_FR)))))
 (grip_l           (max 0 (- grip_fl (* rear_grip_loss_feel (- 1 grip_rl)))))
 (grip_r           (max 0 (- grip_fr (* rear_grip_loss_feel (- 1 grip_rr)))))
-(grip_l           (max 0 (- grip_rl (*front_grip_loss_feel (- 1 grip_fl)))))
-(grip_r           (max 0 (- grip_rr (*front_grip_loss_feel (- 1 grip_fr)))))
+(grip_l           (max 0 grip_fl))
+(grip_r           (max 0 grip_fr))
 
 ############
 #
@@ -4476,8 +4480,8 @@
 
 (angle_d_l        (- wanted_sa_l steering_angle_l))		#diff from where it would have gone by itself to actual steering
 (angle_d_r        (- wanted_sa_r steering_angle_r))
-(angle_d_l        (* angle_d_l 2.58))
-(angle_d_r        (* angle_d_r 2.58))
+(angle_d_l        (* angle_d_l 2.55))
+(angle_d_r        (* angle_d_r 2.55))
 
 (vel_res          (+ velocity_res_offset (* velocity_res_scale (min 1 (* kmh 0.004)))))
 (angle_d_l        (* angle_d_l vel_res))
@@ -4505,8 +4509,8 @@
 (angle_d_r        (* angle_d_r a_r (/ n pn)))
 
 # center full
-(angle_d_l2       (* angle_d_l 80))
-(angle_d_r2       (* angle_d_r 80))
+(angle_d_l2       (* angle_d_l 70))
+(angle_d_r2       (* angle_d_r 70))
 (angle_d_lfb      (* center_full 2.5))
 (angle_d_l2       (* (if (min 0 angle_d_l2) -1 1) (/ (+ (* 15 0.8 (abs angle_d_l2)) (- 1 (/ 1 (+ 1 (* 15 angle_d_lfb (abs angle_d_l2)))))) 13)))
 (angle_d_r2       (* (if (min 0 angle_d_r2) -1 1) (/ (+ (* 15 0.8 (abs angle_d_r2)) (- 1 (/ 1 (+ 1 (* 15 angle_d_lfb (abs angle_d_r2)))))) 13)))
@@ -4528,10 +4532,10 @@
 (tyre_l_res3      (* tyre_resistance3 (smooth angle_d_l2 tyre_resistance3_timing)))
 (tyre_r_res3      (* tyre_resistance3 (smooth angle_d_r2 tyre_resistance3_timing)))
 
-(tyre_fl_stretch  (* front_tyre_stretch_feel grip_fl FL_stretch angle_d_l wheel_diam_FL 6.7))
-(tyre_fr_stretch  (* front_tyre_stretch_feel grip_fr FR_stretch angle_d_r wheel_diam_FR 6.7))
-(tyre_rl_stretch  (* rear_tyre_stretch_feel grip_rl RL_stretch angle_d_l wheel_diam_RL  7.7))
-(tyre_rr_stretch  (* rear_tyre_stretch_feel grip_rr RR_stretch angle_d_r wheel_diam_RR  7.7))
+(tyre_fl_stretch  (* front_tyre_stretch_feel grip_fl FL_stretch angle_d_l wheel_diam_FL 7.0))
+(tyre_fr_stretch  (* front_tyre_stretch_feel grip_fr FR_stretch angle_d_r wheel_diam_FR 7.0))
+(tyre_rl_stretch  (* rear_tyre_stretch_feel grip_rl RL_stretch angle_d_l wheel_diam_RL  8.0))
+(tyre_rr_stretch  (* rear_tyre_stretch_feel grip_rr RR_stretch angle_d_r wheel_diam_RR  8.0))
 
 (tyre_l           (+ tyre_l_init tyre_l_res1 tyre_l_res2 tyre_l_res3 tyre_fl_stretch tyre_rl_stretch))
 (tyre_r           (+ tyre_r_init tyre_r_res1 tyre_r_res2 tyre_r_res3 tyre_fr_stretch tyre_rr_stretch))
@@ -4801,8 +4805,8 @@
 # Scrub FX
 #
 
-(scrub_scale_front 0.60)
-(scrub_scale_rear  0.85)
+(scrub_scale_front 0.80)
+(scrub_scale_rear  0.40)
 
 (FL_scrub         (* (if FL_bump_offroad 0 1) FL_scrub))
 (FR_scrub         (* (if FR_bump_offroad 0 1) FR_scrub))
