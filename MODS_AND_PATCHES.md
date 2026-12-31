@@ -138,6 +138,22 @@
 
 
 <h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/805550/413dfe7829dd6e2776b7daef24c45b6f8f1f9ae5.jpg" alt="Assetto Corsa Competizione Icon" height="30" valign="middle" />
+    Assetto Corsa Competizione
+</h1>
+
+<details>
+<summary><b>Skins</b></summary>
+
+- [Super Taikyu TKRI Marin Kitagawa AMG GT3](https://www.overtake.gg/downloads/super-taikyu-tkri-marin-kitagawa-amg-gt3.83818/)
+- [Boykisser McLaren 720s GT3 Evo](https://www.overtake.gg/downloads/boykisser-mclaren-720s-evo.86265/)
+- [Pacific Racing Team Umamusume BMW GT3](https://www.overtake.gg/downloads/pacific-racing-team-umamusume-bmw-gt3.86785/)
+
+</details>
+
+
+
+<h1>
     <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/1066890/c3099dee505501dc6ca8800ff9042495729d2903.jpg" alt="Automobilista 2 Icon" height="30" valign="middle" />
     Automobilista 2
 </h1>
