@@ -111,7 +111,8 @@
 <summary><b>Skins</b></summary>
 
 - [Formula RSS 2013 V8 Community Skin Pack](https://www.overtake.gg/downloads/formula-rss-2013-v8-f1-2013-community-skinpack.48911/)
-- [Nyanborghini Purracan Skin](https://www.overtake.gg/downloads/nyanborghini-purracan.28258/)
+- [Nyanborghini Purracan](https://www.overtake.gg/downloads/nyanborghini-purracan.28258/)
+- [RSS GT-M Mercer V8 - #23 TKRI 2026 Super Taikyu Series (Kitagawa Marin)](https://www.overtake.gg/downloads/rss-gt-m-mercer-v8-%E2%80%A2-23-tkri-%E2%80%A2-2026-super-taikyu-series.83702/)
 
 </details>
 
@@ -130,6 +131,7 @@
 - [ACC Curbs and Surface sounds for AC](https://www.overtake.gg/downloads/acc-curbs-and-surface-sounds-for-ac.61378/)
 - [ACC Style Pit Indicator](https://www.overtake.gg/downloads/acc-style-pit-indicator-for-assetto-corsa.76787/)
 - [RasmusP's LUTs for G27/29 and DFGT](https://www.overtake.gg/downloads/rasmusps-luts-for-g27-29-and-dfgt.16799/)
+- [breakneckFX - Helmet/Visor Cam NeckFX Script](https://www.overtake.gg/downloads/breakneckfx-helmet-visor-cam-neckfx-script.76594/)
 
 </details>
 
