@@ -308,8 +308,6 @@
     DOOM + DOOM II
 </h1>
 
-I have a separate repository just for this: [doomlauncher-mod-pack](https://github.com/TheRambotnic/doomlauncher-mod-pack). But I'll link everything here as well.
-
 <details>
 <summary><b>Source Port</b></summary>
 
