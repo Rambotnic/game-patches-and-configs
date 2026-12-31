@@ -385,6 +385,9 @@
 
 </details>
 
+> [!NOTE]
+> The [guides](https://dsdarchive.com/guides/dsda_doom) for DSDA-Doom contain all the information for complevel flags and parameters. They're useful if you're running vanilla wads/megawads with it.
+
 
 
 <h1>
