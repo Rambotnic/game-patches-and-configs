@@ -108,6 +108,15 @@
 </details>
 
 <details>
+<summary><b>Skins</b></summary>
+
+- [Formula RSS 2013 V8 Community Skin Pack](https://www.overtake.gg/downloads/formula-rss-2013-v8-f1-2013-community-skinpack.48911/)
+- [Nyanborghini Purracan](https://www.overtake.gg/downloads/nyanborghini-purracan.28258/)
+- [RSS GT-M Mercer V8 - #23 TKRI 2026 Super Taikyu Series (Kitagawa Marin)](https://www.overtake.gg/downloads/rss-gt-m-mercer-v8-%E2%80%A2-23-tkri-%E2%80%A2-2026-super-taikyu-series.83702/)
+
+</details>
+
+<details>
 <summary><b>Misc</b></summary>
 
 - [AssettoServer](https://assettoserver.org/)
@@ -121,10 +130,24 @@
 - [Fonsecker Sound Pack Part 4 (Porsche Pack)](https://www.overtake.gg/downloads/fonsecker-sound-pack-part-4-porsche-pack.13468/)
 - [ACC Curbs and Surface sounds for AC](https://www.overtake.gg/downloads/acc-curbs-and-surface-sounds-for-ac.61378/)
 - [ACC Style Pit Indicator](https://www.overtake.gg/downloads/acc-style-pit-indicator-for-assetto-corsa.76787/)
-- [Formula RSS 2013 V8 Community Skin Pack](https://www.overtake.gg/downloads/formula-rss-2013-v8-f1-2013-community-skinpack.48911/)
-- [Nyanborghini Purracan Skin](https://www.overtake.gg/downloads/nyanborghini-purracan.28258/)
-- [shadow118's F1 Liveries and Resources](https://www.overtake.gg/members/shadow118.231192/#resources)
 - [RasmusP's LUTs for G27/29 and DFGT](https://www.overtake.gg/downloads/rasmusps-luts-for-g27-29-and-dfgt.16799/)
+- [breakneckFX - Helmet/Visor Cam NeckFX Script](https://www.overtake.gg/downloads/breakneckfx-helmet-visor-cam-neckfx-script.76594/)
+
+</details>
+
+
+
+<h1>
+    <img src="https://shared.fastly.steamstatic.com/community_assets/images/apps/805550/413dfe7829dd6e2776b7daef24c45b6f8f1f9ae5.jpg" alt="Assetto Corsa Competizione Icon" height="30" valign="middle" />
+    Assetto Corsa Competizione
+</h1>
+
+<details>
+<summary><b>Skins</b></summary>
+
+- [Super Taikyu TKRI Marin Kitagawa AMG GT3](https://www.overtake.gg/downloads/super-taikyu-tkri-marin-kitagawa-amg-gt3.83818/)
+- [Boykisser McLaren 720s GT3 Evo](https://www.overtake.gg/downloads/boykisser-mclaren-720s-evo.86265/)
+- [Pacific Racing Team Umamusume BMW GT3](https://www.overtake.gg/downloads/pacific-racing-team-umamusume-bmw-gt3.86785/)
 
 </details>
 
@@ -285,7 +308,85 @@
     DOOM + DOOM II
 </h1>
 
-I have a separate repository just for this: [doomlauncher-mod-pack](https://github.com/TheRambotnic/doomlauncher-mod-pack)
+<details>
+<summary><b>Source Port</b></summary>
+
+- [DSDA-Doom](https://github.com/dsda-org/dsda-doom/)
+- [UZDoom](https://github.com/UZDoom/UZDoom/)
+
+</details>
+
+<details>
+<summary><b>Launcher</b></summary>
+
+- [Doom Runner](https://github.com/Youda008/DoomRunner/)
+
+</details>
+
+<details>
+<summary><b>Megawads/Map Packs</b></summary>
+
+- [Ancient Aliens](https://www.doomworld.com/vb/thread/87784)
+- [AUGER;ZENITH](https://www.doomworld.com/vb/thread/123042)
+- [Back to Saturn X Episode 1: Get Out Of My Stations](https://www.doomworld.com/vb/thread/62529)
+- [Back to Saturn X Episode 2: Tower In The Fountain Of Sparks](https://www.doomworld.com/vb/thread/69960)
+- [Eviternity](https://www.doomworld.com/vb/thread/103425)
+- [Eviternity II](https://www.doomworld.com/vb/thread/142015)
+- [SCYTHE](https://www.doomworld.com/idgames/levels/doom2/megawads/scythe)
+- [Stardate 20X6](https://www.doomworld.com/vb/thread/64351)
+- [Stardate 20X7](https://www.doomworld.com/vb/thread/85502)
+- [Sunlust](https://www.doomworld.com/vb/thread/68089)
+- [Valiant](https://www.doomworld.com/vb/thread/71704)
+- [SIGIL + SIGIL II](https://romero.com/sigil)
+
+</details>
+
+<details>
+<summary><b>Mods</b></summary>
+
+- [Ashes 2063](https://www.moddb.com/mods/ashes-2063)
+- [Brutal Doom](https://www.moddb.com/mods/brutal-doom)
+    - [Brutal Doom Platinum](https://github.com/EmeraldCoasttt/BrutalDoomPlatinum)
+	- [Extermination Day](https://www.moddb.com/mods/brutal-doom/forum/thread/extermination-day-beta-001-download)
+- [Brutal Doom 64](https://www.moddb.com/mods/brutal-doom-64)
+	- [v2.5 Patch](https://www.moddb.com/mods/brutal-doom-64/addons/brutal-doom-64-v2-patched)
+	- [DOOM 64 ULTIMATE MUSIC PACK](https://www.moddb.com/mods/brutal-doom-64/addons/the-doom-64-ultimate-music-pack)
+- [Brutal Heretic RPG](https://nzdoom.net/showthread.php?tid=3)
+- [Brutal Hexen RPG](https://nzdoom.net/showthread.php?tid=2)
+- [Brutal Wolfenstein](https://www.moddb.com/mods/brutal-wolfenstein-3d)
+- [Embers of Armageddon](https://www.moddb.com/mods/embers-of-armageddon)
+- [Lambda](https://www.moddb.com/mods/lambda-for-doom-and-d00m-2)
+- [Live Through Doom](https://discord.gg/sAE7jDT)
+- [Project Brutality](https://github.com/pa1nki113r/Project_Brutality)
+- [Siren](https://www.moddb.com/mods/siren-doom-tc)
+
+</details>
+
+<details>
+<summary><b>Misc</b></summary>
+
+- [Brutal Doom v21 Monsters Only](https://www.moddb.com/mods/brutal-doom/downloads/bdv21-monsters-only-version)
+- [Brutal Doom 64 Monsters Only](https://www.moddb.com/mods/brutal-doom-64/addons/brutal-doom-64-monsters-gzdoom-only)
+- [Doom 2 & Heretic Minor Sprite Fixing Projects](https://forum.zdoom.org/viewtopic.php?t=36713)
+- [GZSprFix 2.0 (Revenant100's sprite fixes repacked for GZDoom)](https://forum.zdoom.org/viewtopic.php?t=74649)
+- [IDKFA Soundtrack](https://www.moddb.com/mods/brutal-doom/addons/idkfa-doom-soundtrack)
+- [Hitmarkers](https://www.wad-archive.com/wad/782cb71865e196ea2e4c99b27eb7ce292d42f6b4)
+- [ZMovement 3.2.1](https://forum.zdoom.org/viewtopic.php?t=65095)
+- [Smooth Doom](https://www.doomworld.com/vb/thread/69451)
+- [Alternate Dark Ambient Music Pack](https://www.moddb.com/mods/brutal-doom/addons/alternate-dark-ambient-music-pack)
+- [DoomGals Companion Mod](https://s20-tbl.itch.io/doomgals)
+- [Plutonia MIDI Pack](https://www.doomworld.com/vb/thread/63561)
+- [Plutonia MIDI Pack Metal Cover](https://mega.nz/#!rt9lWQ5S!KigeOsjGNqQntAc60HKLV95MloqhBIMjRUz0R2nDiNI)
+- [Tilt++](https://forum.zdoom.org/viewtopic.php?t=55413)
+- [HXRTC HUD Platinum](https://github.com/FelesNoctis/HXRTCHUD_Platinum)
+- [Damage Indicator](https://www.moddb.com/mods/qol-power-trip/addons/damage-indicator1)
+- [Bolognese Gore Mod](https://www.moddb.com/mods/brutal-doom/downloads/bolognese-gore-mod-v20)
+- [Target Spy](https://github.com/mmaulwurff/target-spy)
+
+</details>
+
+> [!NOTE]
+> The [guides](https://dsdarchive.com/guides/dsda_doom) for DSDA-Doom contain all the information for complevel flags and parameters. They're useful if you're running vanilla wads/megawads with it.
 
 
 
